@@ -1,5 +1,7 @@
 ## Hi there 👋
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F79836&center=true&vCenter=true&width=435&lines=Pull+me+up%2C+I+can+keep+trying...;You+can+keep+up+anytime" alt="Typing SVG" /></a>
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=elvielin&show_icons=true&theme=radical)
+
 <!--
 **elvielin/elvielin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
