@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="36" viewBox="0 0 1000 36" role="img" aria-label="paper divider">
+  <path d="M40 18 C 140 10, 220 26, 320 18 S 440 12, 478 18" fill="none" stroke="#D5C2A2" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="0.5 9">
+    <animate attributeName="stroke-dashoffset" values="0;-19" dur="4s" repeatCount="indefinite"/>
+  </path>
+  <path d="M522 18 C 560 24, 640 10, 740 18 S 860 26, 960 18" fill="none" stroke="#D5C2A2" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="0.5 9">
+    <animate attributeName="stroke-dashoffset" values="0;-19" dur="4s" repeatCount="indefinite"/>
+  </path>
+  <g transform="translate(500 18)">
+    <path d="M0 -6 L1.6 -1.6 L6 0 L1.6 1.6 L0 6 L-1.6 1.6 L-6 0 L-1.6 -1.6 Z" fill="#E7B04C">
+      <animate attributeName="opacity" values="0.35;0.9;0.35" dur="4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>
