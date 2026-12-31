@@ -16,7 +16,9 @@
 
 <div align="center">
 
+<!--
 <a href="https://github.com/elvielin"><img height="165" src="https://github-readme-stats.vercel.app/api?username=elvielin&amp;show_icons=true&amp;bg_color=FBF7EE&amp;title_color=B45309&amp;text_color=5B4A36&amp;icon_color=F79836&amp;ring_color=F79836&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;rank_icon=github" alt="GitHub 统计卡片：星标、提交、PR 与排名" /></a> <a href="https://github.com/elvielin?tab=repositories"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elvielin&amp;layout=compact&amp;langs_count=8&amp;bg_color=FBF7EE&amp;title_color=B45309&amp;text_color=5B4A36&amp;hide_border=true" alt="最常用的编程语言占比" /></a>
+-->
 
 <a href="https://github.com/elvielin"><img src="https://github-readme-activity-graph.vercel.app/graph?username=elvielin&amp;bg_color=FBF7EE&amp;color=5B4A36&amp;line=F79836&amp;point=B45309&amp;area=true&amp;area_color=F3D9B1&amp;title_color=B45309&amp;hide_border=true&amp;radius=14" alt="近期提交与贡献活动曲线" /></a>
 
