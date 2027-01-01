@@ -2,7 +2,7 @@
 
 <img src="./assets/hero.svg" width="100%" alt="暖纸风开篇横幅：纸飞机飞过晴天，写下「慢慢来，比较快」" />
 
-## Hi there 👋 This is Elvielin.
+## Hi there 👋 This is Elvielin.HPNY2027
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F79836&center=true&vCenter=true&width=435&lines=Pull+me+up%2C+I+can+keep+trying...;You+can+keep+up+anytime" alt="打字特效：Pull me up, I can keep trying... / You can keep up anytime" /></a>
 
@@ -30,6 +30,6 @@
 
 <img src="./assets/quotes.svg" width="100%" alt="纸上小记：六条哲理短句每五秒自动换页" />
 
-<sub>慢慢来，比较快 · 感谢路过，愿你今天也有一小片好天气 🌿</sub>
+<sub>慢慢来，比较快 · 感谢路过，愿你今天也有一小片好天气🌿</sub>
 
 </div>
